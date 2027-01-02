@@ -1,0 +1,250 @@
+{
+ "schema": 1,
+ "generated_at": "2027-01-02T13:49:33Z",
+ "engine": {
+  "state": "unknown",
+  "step": null,
+  "total": null,
+  "changed_at": "2026-12-30T06:21:10Z"
+ },
+ "title": "Untitled Sandbox MMO",
+ "headline": "and on that day, everyone agreed to forget.",
+ "summary": "We are planning an original sandbox MMORPG for PC. Farm, build, craft, trade, fight, sail, sit on a jury or besiege a castle, all in one shared land where every place has a past.",
+ "stage": "Early work. There is no game footage yet, and we will not show any before it holds up next to the best games.",
+ "focus": {
+  "as_of": "2027-01-02",
+  "lead": "Two things come first: a film of our valley, straight from the engine, and our two people walking up its road. You will see neither before it has passed every check.",
+  "items": [
+   {
+    "title": "The valley",
+    "detail": "Every test of the program that films it is being run again. We found faults in our own work at the last moment and held it back."
+   },
+   {
+    "title": "Two people on a road",
+    "detail": "They walk up a hill of real stones. Each foot has to stand on its stone and not slide or sink."
+   },
+   {
+    "title": "Heavy cloth",
+    "detail": "The sleeves of the wool coat sit too deep in places, and the trousers fail in the fold between the knees. Both are being worked on, the trousers with a new method."
+   },
+   {
+    "title": "Real trees",
+    "detail": "The first oak, birch, hazel, hornbeam and alder are ready to be planted beside the road."
+   }
+  ]
+ },
+ "milestones": [
+  {
+   "title": "Vision, first draft",
+   "detail": "What the game is, what would make it a failure, and what is still undecided.",
+   "status": "done"
+  },
+  {
+   "title": "Combat footage studies",
+   "detail": "What gives a hit its weight, learned from other action games. We never copy moves.",
+   "status": "done"
+  },
+  {
+   "title": "Life skills and living characters",
+   "detail": "First proposals for crafting, gathering, and characters who remember you.",
+   "status": "done"
+  },
+  {
+   "title": "Voice, music and interface",
+   "detail": "First research finished. No voice or music tool is chosen yet.",
+   "status": "done"
+  },
+  {
+   "title": "Unreal Engine 5.9",
+   "detail": "Built from its source code and in daily use.",
+   "status": "done"
+  },
+  {
+   "title": "Deep lore and world canon",
+   "detail": "The first history of the world is finished. Every specialist has to know it before starting work.",
+   "status": "done"
+  },
+  {
+   "title": "Mock-ups and second studies",
+   "detail": "Boss fights, crafting balance and sound direction are finished. Interface, people and beasts started again to reach a higher standard.",
+   "status": "in_progress"
+  },
+  {
+   "title": "An empty test world",
+   "detail": "A blank map on our own server that test players can join, to prove the foundation works.",
+   "status": "next"
+  },
+  {
+   "title": "A chosen look for the interface",
+   "detail": "Picked from the mock-ups before anything is built.",
+   "status": "next"
+  },
+  {
+   "title": "Combat",
+   "detail": "First a duel, then small groups, then crowds.",
+   "status": "later"
+  },
+  {
+   "title": "Farm, craft, carry, sell",
+   "detail": "The working life of the world, with thieves and the law in between.",
+   "status": "later"
+  },
+  {
+   "title": "Large battles",
+   "detail": "Busy towns and castle courtyards, only as big as testing allows.",
+   "status": "later"
+  }
+ ],
+ "activity": [
+  {
+   "at": "2027-01-02",
+   "text": "Changed the way we calculate trousers after the same fold failed again."
+  },
+  {
+   "at": "2027-01-02",
+   "text": "Held back the first film of the valley until three late faults are mended."
+  },
+  {
+   "at": "2027-01-01",
+   "text": "Decided that you can try gear on and look at it before you wear it."
+  },
+  {
+   "at": "2027-01-01",
+   "text": "Threw out the first old bear for good. The next one starts from real bones."
+  },
+  {
+   "at": "2027-01-01",
+   "text": "Found the first five real trees for the valley."
+  },
+  {
+   "at": "2026-12-30",
+   "text": "Took the night picture off this page. Its figures looked like paper dolls."
+  },
+  {
+   "at": "2026-12-30",
+   "text": "Gave the weather its own three teams: sky, surfaces and wind."
+  },
+  {
+   "at": "2026-12-30",
+   "text": "Set one rule for everybody: nothing may look like it comes from another game, not even a test."
+  },
+  {
+   "at": "2026-12-30",
+   "text": "Had an independent judge mark our pictures. None reached the standard yet."
+  },
+  {
+   "at": "2026-12-30",
+   "text": "Started the old bear, the first people, the interface and the music again from the beginning."
+  },
+  {
+   "at": "2026-12-30",
+   "text": "Decided the first great beast: an old bear taller than any door."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Decided to rewrite the history of the world. The new one starts with people, and must be clear on the first read."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Decided that the first evening ends with one memory in the ruined home you restore."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Finished two rival histories of the world and started checking both."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Decided the first slice: one evening in one valley, finished to full quality."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Finished the studies of mounts, boss warnings and the shape of the land."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Rejected the first interface mock-ups and started again."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Started the first Unreal landscape test and a 3D creature test."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Decided that one player can master every craft, but a masterpiece needs three players."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Finished the studies of boss fights, crafting balance, sound direction, and day and night."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Started the deep lore study and the interface mock-ups."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Finished the studies of life skills, living characters, voice tools and interface."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Finished the combat footage study and the Where Winds Meet study."
+  },
+  {
+   "at": "2026-12-29T15:41:00Z",
+   "text": "Started the first full compile of Unreal Engine 5.9."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Installed Blender 5.2 LTS."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Finished the soundtrack study and the music tool survey."
+  },
+  {
+   "at": "2026-12-29",
+   "text": "Wrote the first draft of the game vision."
+  }
+ ],
+ "pillars": [
+  {
+   "name": "A world that forgot",
+   "text": "Every record in this world begins on the same day, in the middle of a sentence. One continent writes everything down and carries it for generations. The other burns its records and starts again. Places remember what people chose to forget. The question everyone argues over: is forgetting mercy or theft?",
+   "note": ""
+  },
+  {
+   "name": "Living characters",
+   "text": "Characters who remember what you did and treat you differently for it. They follow their own quests, change over time and can become companions with lives of their own, free to disagree with you or leave.",
+   "note": "Our aim, not yet proven in a working game"
+  },
+  {
+   "name": "Action combat",
+   "text": "No tab targeting. You aim, dodge and commit. Each class has one weapon and a complete moveset: a greatsword stays heavy and grounded, dual blades leap and spin. The weight we are aiming for is inspired by Vindictus: Defying Fate, a game we have no connection with.",
+   "note": ""
+  },
+  {
+   "name": "Life skills",
+   "text": "Crafting takes real skill, with choices to make during each craft. Gathering and fishing are pursuits of their own, with rare finds and shared trips. You can live a full life here without fighting, and build or restore places together for everyone to see.",
+   "note": ""
+  },
+  {
+   "name": "Land and towns",
+   "text": "Homes and farms stand in the same world everyone walks through, and some towns grow or decline with trade and war. Every active player should be able to earn a small farm. The plan is one subscription, the same for everyone, with power and land never for sale.",
+   "note": ""
+  },
+  {
+   "name": "Trade and law",
+   "text": "Haul goods overland or by ship, and mind who is watching. Rob a trader where the law holds and you become wanted. A jury of players decides whether you are guilty, and repeat offenders are exiled.",
+   "note": ""
+  },
+  {
+   "name": "Music",
+   "text": "The score grows out of the history of the world. Every land, people and great moment gets music with a reason behind it, so you feel what a place has been through. Players will write their own music and perform it together.",
+   "note": ""
+  }
+ ],
+ "making": [
+  "One person directs this project and makes the decisions. A team of AI specialists does the research, writing, code and tool setup.",
+  "Thirty-two specialist roles are set up so far, covering areas such as combat, story, world building, armour and weapons, crafting and economy, music, interface and testing. The score is planned to be composed with AI tools under close human direction.",
+  "We say so openly because you should know how a game is made. The world, its characters and its art will be original."
+ ]
+}
